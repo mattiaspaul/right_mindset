@@ -37,7 +37,7 @@ Official AbdomenCTCT test set (Dice over the 7 labelled training organs) and lan
 Semantic foundation features (anatomix) maximise in-domain label overlap but transfer less well to the unseen intra-patient benchmarks. Our self-similarity descriptor balances both. Training it jointly with anatomix features gives the best in-domain accuracy while keeping much of the robustness. See the paper for all baselines, ablations and statistics.
 
 ![Abdominal validation pair](docs/figures/abdomen_pair.png)
-*AbdomenCTCT validation pair 30 ← 24 (coronal): fixed labels as fill, propagated moving labels as contours.*
+*AbdomenCTCT validation pair 30 ← 24 (coronal): fixed labels as fill, propagated moving labels as contours (blue: liver, orange: kidneys, green: stomach, red: aorta, purple: spleen); Dice and landmark TRE of this pair at the bottom.*
 
 ![COPD](docs/figures/copd.png)
 *DIR-Lab COPD: case 2 before and after registration, and the cumulative landmark TRE over all ten cases.*
