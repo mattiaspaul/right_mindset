@@ -1,0 +1,7 @@
+torch>=2.1
+numpy
+scipy
+nibabel
+# optional, for the anatomix-based models (weights/abdomen_anatomix_lora16_slim.pth, weights/abdomen_fusion_e2e_slim.pth):
+#   git clone https://github.com/neel-dey/anatomix ; export MINDSET_ANATOMIX=/path/to/anatomix ; pip install huggingface_hub
+# optional, for preprocessing: TotalSegmentator, corrField (EMPIRE10 training correspondences)
